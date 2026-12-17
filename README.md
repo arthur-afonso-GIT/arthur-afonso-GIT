@@ -58,9 +58,9 @@
       <p><strong>Tech:</strong> Python · PySide6 · Supabase · PostgreSQL · TypeScript · OCR</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🏆 <a href="https://github.com/arthur-afonso-GIT/pacer-app">Pacer</a></h3>
-      <p>A mobile-first social platform that turns habit building into collaborative challenges. Users can create groups, submit activities with evidence, review and negotiate points, track streaks, and follow calendars and leaderboards in a secure installable PWA.</p>
-      <p><strong>Tech:</strong> React · TypeScript · Vite · Tailwind CSS · Supabase · PostgreSQL</p>
+      <h3>🏢 <a href="https://github.com/arthur-afonso-GIT/centraliza">Centraliza</a></h3>
+      <p>A shared workspace for occupational health surveillance teams. It brings requests, deadlines, inspection records, protected evidence, meetings, notices, and team conversations into one place, with role-based access and a traceable review workflow.</p>
+      <p><strong>Tech:</strong> React · TypeScript · Django REST Framework · PostgreSQL</p>
     </td>
   </tr>
 </table>
